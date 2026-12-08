@@ -1,6 +1,6 @@
-<!-- Menu Navigasi Samping (Sidebar) -->
+ 
         <aside class="app-sidebar bg-body-secondary shadow" data-bs-theme="dark">
-            <!-- Brand Logo -->
+           
             <div class="sidebar-brand">
                 <a href="<?= base_url('dashboard') ?>" class="brand-link">
                     <img src="<?= base_url('assets/img/AdminLTELogo.png') ?>" alt="AdminLTE Logo" class="brand-image opacity-75 shadow" />
@@ -8,7 +8,7 @@
                 </a>
             </div>
 
-            <!-- Menu Sidebar -->
+           
             <div class="sidebar-wrapper">
                 <nav class="mt-2">
                     <ul class="nav sidebar-menu flex-column" data-lte-toggle="treeview" role="menu" data-accordion="false">

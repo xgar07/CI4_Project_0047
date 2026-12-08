@@ -2,7 +2,7 @@
 
 <?= $this->section('content') ?>
 <div class="row">
-    <!-- Kolom Kiri: Kartu Foto Profil -->
+  
     <div class="col-md-4">
         <div class="card card-primary card-outline">
             <div class="card-body box-profile text-center">
@@ -29,7 +29,8 @@
         </div>
     </div>
 
-    <!-- Kolom Kanan: Detail Biodata Dinamis -->
+
+    
     <div class="col-md-8">
         <div class="card card-primary card-outline">
             <div class="card-header">

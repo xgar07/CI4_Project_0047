@@ -2,9 +2,9 @@
 <?= $this->include('layout/topbar') ?>
 <?= $this->include('layout/sidebar') ?>
 
-<!-- Konten Utama Dinamis -->
+
 <main class="app-main">
-    <!-- Header Judul Halaman -->
+ 
     <div class="app-content-header">
         <div class="container-fluid">
             <div class="row">
@@ -21,7 +21,8 @@
         </div>
     </div>
 
-    <!-- Area Konten Halaman Anak -->
+ 
+    
     <div class="app-content">
         <div class="container-fluid">
             <?= $this->renderSection('content') ?>

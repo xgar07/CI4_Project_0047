@@ -1,7 +1,7 @@
 <?= $this->extend('layout/main') ?>
 
 <?= $this->section('content') ?>
-<!-- Baris Info Box Statistik -->
+
 <div class="row">
     <div class="col-12 col-sm-6 col-md-3">
         <div class="info-box">
@@ -52,7 +52,7 @@
     </div>
 </div>
 
-<!-- Card Selamat Datang & Jadwal -->
+
 <div class="row mt-2">
     <div class="col-lg-12">
         <div class="card card-primary card-outline">
